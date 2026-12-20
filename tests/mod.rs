@@ -104,7 +104,7 @@ impl TestHarness {
             )
             .pfn_user_callback(Some(vulkan_debug_callback));
 
-        let debug_report_loader = debug_utils::Instance::new(&entry, &instance);
+        let debug_report_loader = debug_utils::Instance::load(&entry, &instance);
         let debug_callback = unsafe {
             debug_report_loader
                 .create_debug_utils_messenger(&debug_info, None)

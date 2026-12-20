@@ -10,7 +10,7 @@ use crate::AllocationCreateInfo;
 use crate::Allocator;
 use crate::PoolCreateInfo;
 use crate::RawPoolHandle;
-use ash::prelude::VkResult;
+use ash::VkResult;
 use ash::vk;
 
 /// Represents a custom memory pool.
